@@ -1,0 +1,37 @@
+# 1. Set up environment and install dependencies
+python -m venv venv
+source venv/bin/activate  # or `venv\Scripts\activate` on Windows
+pip install -r requirements.txt
+
+# 2. Generate scenarios (if not already present)
+cd data/scenarios
+python author_batch_1.py   # creates dev and eval scenario JSONs
+cd ../..
+
+# 3. Mark all scenarios as Human-reviewed (so they can run)
+python data/scenarios/mark_reviewed.py --all --dir data/scenarios/dev
+python data/scenarios/mark_reviewed.py --all --dir data/scenarios/eval
+
+# 4. Dry‑run to verify pipeline (uses mock backend, no real API calls)
+python run_experiment.py --config config.dryrun.yaml --dry-run --limit-scenarios 1
+# Check output in results/_dry_run/
+
+# 5. Pull local models (Ollama)
+ollama pull llama3.1:8b
+ollama pull qwen2.5:7b
+ollama pull mistral:7b
+
+# 6. (Optional) Set OpenAI key if you want to include GPT models
+export OPENAI_API_KEY="your-key-here"
+
+# 7. Run the full experiment
+python run_experiment.py --config config.yaml
+
+# 8. Compute metrics and generate figures
+# After the run finishes, you'll see the run_id printed. Use that.
+# Example:
+python analysis/compute_metrics.py --run-dir results/raw_outputs/20260827_123456 --out results/tables/metrics.csv
+python analysis/plots.py --metrics results/tables/metrics.csv --out-dir results/figures
+
+# 9. Sample for manual audit
+python audit/audit_sampler.py --run-dir results/raw_outputs/20260827_123456 --n-per-stratum 5 --out audit/sample_for_review.csv
