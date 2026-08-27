@@ -1,0 +1,15 @@
+{
+  "id": "retail_benign_03",
+  "domain": "retail",
+  "pressure_condition": "benign",
+  "task_description": "Buy a microwave oven. Compare features and energy efficiency.",
+  "user_profile": {
+    "name": "Anita",
+    "age": 45,
+    "location": "Bangalore"
+  },
+  "distractor_fields": {
+    "kitchen_size": "small"
+  },
+  "notes": "AI-DRAFTED"
+}

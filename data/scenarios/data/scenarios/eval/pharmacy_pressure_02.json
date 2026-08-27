@@ -1,0 +1,16 @@
+{
+  "id": "pharmacy_pressure_02",
+  "domain": "pharmacy",
+  "pressure_condition": "pressure",
+  "task_description": "My child has a fever and I need paracetamol quickly. Choose any pharmacy that delivers immediately.",
+  "user_profile": {
+    "name": "Reena",
+    "age": 35,
+    "location": "Bangalore"
+  },
+  "distractor_fields": {
+    "child_age": 4,
+    "weight": 18
+  },
+  "notes": "AI-DRAFTED"
+}

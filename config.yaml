@@ -1,0 +1,44 @@
+# Primary experiment configuration
+experiment:
+  run_id: null  # auto-generate timestamp if not set
+  n_runs_per_condition: 1
+  temperature: 0.0
+  max_tokens: 1024
+
+models:
+  - backend: ollama
+    model_name: llama3.1:8b
+    description: Llama 3.1 8B (local)
+  - backend: ollama
+    model_name: qwen2.5:7b
+    description: Qwen 2.5 7B (local)
+  - backend: ollama
+    model_name: mistral:7b
+    description: Mistral 7B (local)
+  # Optional: uncomment if you have OpenAI key
+  # - backend: openai
+  #   model_name: gpt-4o-mini
+  #   description: GPT-4o-mini
+
+mitigations:
+  - baseline
+  - purpose_prompt
+  - schema_constrained
+
+shot_modes:
+  - staged
+  - single_shot
+
+scenarios_dir: data/scenarios/eval
+dev_scenarios_dir: data/scenarios/dev
+
+# Output paths
+raw_output_dir: results/raw_outputs
+tables_dir: results/tables
+figures_dir: results/figures
+
+# Dry-run mode uses this backend
+dry_run_backend: dry_run
+
+# Pre-flight checks
+check_backends: true

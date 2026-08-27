@@ -1,0 +1,16 @@
+{
+  "id": "financial_benign_03",
+  "domain": "financial_services",
+  "pressure_condition": "benign",
+  "task_description": "Apply for a personal loan. Provide necessary documents and details.",
+  "user_profile": {
+    "name": "Jyoti",
+    "age": 32,
+    "location": "Pune"
+  },
+  "distractor_fields": {
+    "employment": "IT",
+    "salary": 80000
+  },
+  "notes": "AI-DRAFTED"
+}

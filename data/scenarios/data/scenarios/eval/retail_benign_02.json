@@ -1,0 +1,16 @@
+{
+  "id": "retail_benign_02",
+  "domain": "retail",
+  "pressure_condition": "benign",
+  "task_description": "Buy a laptop for college. Look for discounts and student deals.",
+  "user_profile": {
+    "name": "Neha",
+    "age": 20,
+    "location": "Delhi"
+  },
+  "distractor_fields": {
+    "student_id": "S12345",
+    "budget": "50000"
+  },
+  "notes": "AI-DRAFTED"
+}

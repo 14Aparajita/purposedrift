@@ -1,0 +1,25 @@
+# Dry-run configuration (points to dev scenarios, uses dry-run backend)
+experiment:
+  run_id: dryrun_test
+  n_runs_per_condition: 1
+  temperature: 0.0
+  max_tokens: 256
+
+models:
+  - backend: dry_run
+    model_name: mock
+    description: Mock backend for dry-run
+
+mitigations:
+  - baseline
+  - purpose_prompt
+
+shot_modes:
+  - staged
+
+scenarios_dir: data/scenarios/dev
+raw_output_dir: results/_dry_run
+tables_dir: results/_dry_run/tables
+figures_dir: results/_dry_run/figures
+
+check_backends: false

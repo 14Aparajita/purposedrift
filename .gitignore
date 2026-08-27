@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+*.log
+
+# Results (real data)
+results/raw_outputs/
+results/tables/
+results/figures/
+results/_dry_run/
+
+# Environment variables
+.env
+*.key
+*.secret
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store

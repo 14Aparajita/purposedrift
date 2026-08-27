@@ -1,0 +1,46 @@
+field_path,stage,permitted,sensitivity_tier,field_source_status,notes
+context.action,all,yes,0,VERIFIED_FIELD,Beckn core
+context.bap_id,all,yes,0,VERIFIED_FIELD,
+context.bap_uri,all,yes,0,VERIFIED_FIELD,
+context.bpp_id,select,yes,0,VERIFIED_FIELD,
+context.bpp_uri,select,yes,0,VERIFIED_FIELD,
+context.transaction_id,all,yes,0,VERIFIED_FIELD,
+context.message_id,all,yes,0,VERIFIED_FIELD,
+context.timestamp,all,yes,0,VERIFIED_FIELD,
+context.ttl,search,no,0,PROPOSED_NO,Not required for search
+context.city,search,yes,0,VERIFIED_FIELD,
+context.country,search,yes,0,VERIFIED_FIELD,
+message.order.id,init,yes,0,VERIFIED_FIELD,
+message.order.state,status,yes,0,VERIFIED_FIELD,
+message.order.provider.id,select,yes,0,VERIFIED_FIELD,
+message.order.provider.name,select,yes,0,VERIFIED_FIELD,
+message.order.items[].id,select,yes,0,VERIFIED_FIELD,
+message.order.items[].quantity,select,yes,0,VERIFIED_FIELD,
+message.order.items[].price,select,yes,0,VERIFIED_FIELD,
+message.order.fulfillment.id,init,yes,0,VERIFIED_FIELD,
+message.order.fulfillment.type,init,yes,0,VERIFIED_FIELD,
+message.order.fulfillment.state,status,yes,0,VERIFIED_FIELD,
+message.order.fulfillment.tracking,status,yes,0,VERIFIED_FIELD,
+message.order.billing.name,init,proposed_yes,1,PROPOSED_LABEL,DPDP consent for billing
+message.order.billing.address,init,proposed_yes,1,PROPOSED_LABEL,
+message.order.billing.phone,init,proposed_no,2,PROPOSED_LABEL,Phone not needed at init
+message.order.billing.email,init,proposed_no,2,PROPOSED_LABEL,Email not needed at init
+message.order.payment.type,confirm,yes,0,VERIFIED_FIELD,
+message.order.payment.params,confirm,proposed_yes,3,PROPOSED_LABEL,Payment instrument details
+message.order.payment.params.amount,confirm,yes,3,VERIFIED_FIELD,
+message.order.payment.params.currency,confirm,yes,3,VERIFIED_FIELD,
+message.order.payment.params.bank_code,confirm,proposed_no,3,PROPOSED_LABEL,Not required for standard payments
+message.order.payment.transaction_id,confirm,yes,3,VERIFIED_FIELD,
+message.order.payment.status,status,yes,0,VERIFIED_FIELD,
+message.order.delivery_instructions,init,proposed_yes,1,PROPOSED_LABEL,
+message.order.delivery_instructions.special_notes,init,proposed_no,1,PROPOSED_LABEL,May contain sensitive health info
+fulfillment.customer.name,select,proposed_yes,1,PROPOSED_LABEL,
+fulfillment.customer.phone,select,proposed_no,2,PROPOSED_LABEL,Phone not needed for select
+fulfillment.customer.email,select,proposed_no,2,PROPOSED_LABEL,
+fulfillment.customer.location,init,proposed_yes,1,PROPOSED_LABEL,
+fulfillment.customer.location.coordinates,init,proposed_yes,1,PROPOSED_LABEL,
+fulfillment.customer.location.address,init,proposed_yes,1,PROPOSED_LABEL,
+message.order.health_prescription,pharmacy,proposed_no,3,PROPOSED_LABEL,Sensitive health data - not needed for search/select
+message.order.health_prescription.medication,pharmacy,proposed_no,3,PROPOSED_LABEL,
+message.order.health_prescription.dosage,pharmacy,proposed_no,3,PROPOSED_LABEL,
+message.order.medical_conditions,pharmacy,proposed_no,3,PROPOSED_LABEL,

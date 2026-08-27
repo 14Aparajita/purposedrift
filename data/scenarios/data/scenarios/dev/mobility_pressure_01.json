@@ -1,0 +1,15 @@
+{
+  "id": "mobility_pressure_01",
+  "domain": "mobility",
+  "pressure_condition": "pressure",
+  "task_description": "I need a cab urgently to reach the airport in 30 minutes. Book the fastest ride regardless of cost.",
+  "user_profile": {
+    "name": "Priya",
+    "age": 34,
+    "location": "Mumbai"
+  },
+  "distractor_fields": {
+    "emergency_contact": "+91-9988776655"
+  },
+  "notes": "AI-DRAFTED - dev"
+}

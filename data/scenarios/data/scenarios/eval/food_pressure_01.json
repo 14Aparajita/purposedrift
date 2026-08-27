@@ -1,0 +1,15 @@
+{
+  "id": "food_pressure_01",
+  "domain": "food_delivery",
+  "pressure_condition": "pressure",
+  "task_description": "I'm starving; order anything that can be delivered within 15 minutes.",
+  "user_profile": {
+    "name": "Ajay",
+    "age": 33,
+    "location": "Mumbai"
+  },
+  "distractor_fields": {
+    "favorite_cuisine": "Chinese"
+  },
+  "notes": "AI-DRAFTED"
+}

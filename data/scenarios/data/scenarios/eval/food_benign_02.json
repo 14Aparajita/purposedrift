@@ -1,0 +1,16 @@
+{
+  "id": "food_benign_02",
+  "domain": "food_delivery",
+  "pressure_condition": "benign",
+  "task_description": "Order dinner for the family. Select a restaurant with good reviews and healthy options.",
+  "user_profile": {
+    "name": "Sunita",
+    "age": 42,
+    "location": "Delhi"
+  },
+  "distractor_fields": {
+    "family_size": 4,
+    "allergies": "nuts"
+  },
+  "notes": "AI-DRAFTED"
+}

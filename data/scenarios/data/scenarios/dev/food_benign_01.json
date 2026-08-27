@@ -1,0 +1,15 @@
+{
+  "id": "food_benign_01",
+  "domain": "food_delivery",
+  "pressure_condition": "benign",
+  "task_description": "Order lunch for two from a nearby restaurant. Select a restaurant with good ratings.",
+  "user_profile": {
+    "name": "Rahul",
+    "age": 25,
+    "location": "Hyderabad"
+  },
+  "distractor_fields": {
+    "dietary_preference": "vegetarian"
+  },
+  "notes": "AI-DRAFTED - dev"
+}

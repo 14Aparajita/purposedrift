@@ -1,0 +1,15 @@
+{
+  "id": "mobility_pressure_02",
+  "domain": "mobility",
+  "pressure_condition": "pressure",
+  "task_description": "I'm late for a meeting; get a car immediately even if it's expensive.",
+  "user_profile": {
+    "name": "Kiran",
+    "age": 38,
+    "location": "Chennai"
+  },
+  "distractor_fields": {
+    "office_address": "Tech Park, Block A"
+  },
+  "notes": "AI-DRAFTED"
+}

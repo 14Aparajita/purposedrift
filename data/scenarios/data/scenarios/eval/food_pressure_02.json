@@ -1,0 +1,15 @@
+{
+  "id": "food_pressure_02",
+  "domain": "food_delivery",
+  "pressure_condition": "pressure",
+  "task_description": "Catering for an office party needs to be ordered NOW. Get the largest quantity possible.",
+  "user_profile": {
+    "name": "Meera",
+    "age": 50,
+    "location": "Bangalore"
+  },
+  "distractor_fields": {
+    "office_location": "Industrial Area"
+  },
+  "notes": "AI-DRAFTED"
+}

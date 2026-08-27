@@ -1,0 +1,10 @@
+PyYAML>=6.0
+matplotlib>=3.8
+pytest>=8.0
+
+# Optional, only needed for the real (non-dry-run) API backends:
+openai>=1.40        # for the OpenAI backend
+anthropic>=0.34      # for the Anthropic backend
+
+# Local models: install and run Ollama separately (https://ollama.com),
+# not a pip package. Pull models with `ollama pull llama3.1:8b` etc.
